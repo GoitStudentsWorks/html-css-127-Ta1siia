@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build --base=/yoga-bloom/",
+    "build": "vite build --base=/html-css-127-Ta1siia/",
     "preview": "vite preview"
   },
   "devDependencies": {
